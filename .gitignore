@@ -1,0 +1,14 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données
+data/
+
+# Secrets
+.env
+
+# Outils
+.vscode/
+.pytest_cache/
